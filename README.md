@@ -1,4 +1,4 @@
-# ¡Hola! Soy Ivón Vera 👋
+# ¡Hola! Soy Ivón 👋
 
 ### Desarrolladora Web en formación
 
