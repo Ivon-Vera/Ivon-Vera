@@ -21,5 +21,6 @@ Me interesa crear aplicaciones web funcionales, trabajar en interfaces dinámica
 - Desarrollando aplicaciones con React.
 - Practicando programación y resolución de problemas.
 - Trabajando con Git y GitHub.
+
 📫 Contacto
 Linkedin: https://www.linkedin.com/in/veraivon/
