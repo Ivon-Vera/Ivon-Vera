@@ -1,5 +1,5 @@
 Hola! Soy Ivón👋
-Desarrolladora Web en formación
+Desarrolladora Web en formación.
 Actualmente me encuentro estudiando programación y desarrollando proyectos personales y académicos para fortalecer mis conocimientos en desarrollo web.
 
 Me interesa crear aplicaciones web funcionales, trabajar en interfaces dinámicas y continuar aprendiendo nuevas tecnologías.
